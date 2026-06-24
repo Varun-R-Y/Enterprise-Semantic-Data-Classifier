@@ -1,0 +1,1649 @@
+[
+  {
+    "truth": "Banking",
+    "cols": [
+      "customer_id",
+      "age",
+      "gender",
+      "balance",
+      "credit_score"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "transaction_id",
+      "transaction_amount",
+      "transaction_time",
+      "fraud_flag"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "loan_amount",
+      "loan_status",
+      "debt",
+      "income_ratio"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "account_activity",
+      "products",
+      "loan_intent"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "customer_name",
+      "salary",
+      "credit_card_flag"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "account_type",
+      "demographics",
+      "loan_int_rate"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "cust_id",
+      "acc_balance",
+      "txn_amt",
+      "cr_score"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "active_member",
+      "num_of_products",
+      "estimated_salary"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "step",
+      "type",
+      "amount",
+      "nameOrig",
+      "oldbalanceOrg",
+      "newbalanceOrig"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "client_id",
+      "income",
+      "loan_grade",
+      "payment_to_income"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "borrower_id",
+      "principal_balance",
+      "interest_accrued",
+      "default_status"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "txn_ref",
+      "withdrawal_amt",
+      "deposit_amt",
+      "ledger_bal"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "cardholder_name",
+      "cc_number",
+      "cvv",
+      "expiry_date",
+      "credit_limit"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "mortgage_id",
+      "property_value",
+      "down_payment",
+      "emi_amount"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "payee_name",
+      "payer_name",
+      "transfer_amount",
+      "currency"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "account_holder",
+      "overdraft_limit",
+      "bounced_checks"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "investor_id",
+      "portfolio_value",
+      "dividend_yield",
+      "stock_ticker"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "merchant_id",
+      "pos_terminal",
+      "settlement_amount",
+      "interchange_fee"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "subscriber_id",
+      "monthly_fee",
+      "late_payment_penalty"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "audit_trail_id",
+      "maker_checker_status",
+      "compliance_flag"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "routing_number",
+      "swift_bic",
+      "iban_code",
+      "sort_code"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "dsr_ratio",
+      "ltv_ratio",
+      "basel_iii_tier_1",
+      "car_ratio"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "sepa_mandate",
+      "direct_debit_ref",
+      "bacs_trace"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "kyc_status",
+      "aml_alert_score",
+      "pep_screening",
+      "sanctions_hit"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "libor_rate",
+      "sofr_rate",
+      "repo_margin",
+      "haircut_pct"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "policy_id",
+      "premium_amount",
+      "claim_amount",
+      "coverage"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "claim_status",
+      "insured_person",
+      "policy_type",
+      "claim_date"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "insurance_charges",
+      "bmi",
+      "smoker",
+      "children"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "vehicle_age",
+      "vehicle_damage",
+      "vehicle_price"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "driver_rating",
+      "marital_status",
+      "blood_pressure"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "police_report",
+      "witness_present",
+      "claims_severity"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "deductible",
+      "beneficiary",
+      "insured"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "policyholder",
+      "annual_premium",
+      "claim_frequency"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "age",
+      "sex",
+      "bmi",
+      "children",
+      "smoker",
+      "region",
+      "charges"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "auto_model",
+      "collision_coverage",
+      "comprehensive_coverage"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "underwriter_id",
+      "risk_category",
+      "quote_amount"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "loss_date",
+      "loss_description",
+      "adjuster_id",
+      "payout_amt"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "liability_limit",
+      "bodily_injury_cap",
+      "property_damage_cap"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "renewal_date",
+      "lapsed_policy_flag",
+      "grace_period_days"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "copay_amount",
+      "out_of_pocket_max",
+      "coinsurance_pct"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "broker_commission",
+      "agency_code",
+      "sales_channel"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "workers_comp_class",
+      "payroll_estimate",
+      "experience_modifier"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "life_assured",
+      "death_benefit",
+      "term_years",
+      "surrender_value"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "flood_zone",
+      "building_replacement_cost",
+      "roof_age"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "telematics_id",
+      "hard_braking_events",
+      "miles_driven",
+      "night_driving_pct"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "subrogation_status",
+      "salvage_value",
+      "total_loss_indicator"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "incurred_but_not_reported",
+      "ibnr_reserves",
+      "loss_ratio"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "reinsurance_treaty",
+      "cedant_retention",
+      "facultative_limit"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "morbidity_table",
+      "mortality_rate",
+      "actuarial_present_value"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "clue_report_id",
+      "mvr_points",
+      "sr22_filing"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "patient_id",
+      "diagnosis",
+      "treatment",
+      "admission_date"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "discharge_date",
+      "doctor_name",
+      "hospital_name"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "medical_condition",
+      "blood_type",
+      "medication",
+      "test_results"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "billing_amount",
+      "hypertension",
+      "appointment_id"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "glucose_level",
+      "cholesterol",
+      "max_heart_rate"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "chest_pain_type",
+      "fasting_blood_sugar",
+      "resting_ecg"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "exercise_angina",
+      "st_depression",
+      "st_slope"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "major_vessels",
+      "thalassemia",
+      "heart_disease",
+      "stroke"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "insulin",
+      "pregnancies",
+      "diabetes_pedigree",
+      "skin_thickness"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "patient_history",
+      "medical_history",
+      "doctor_notes"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "clinic_id",
+      "attending_physician",
+      "nurse_on_duty"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "lab_test_name",
+      "reference_range",
+      "lab_result_value"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "prescription_id",
+      "dosage",
+      "frequency",
+      "refills_left"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "surgical_procedure",
+      "operating_room",
+      "anesthesia_type"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "icu_stay_days",
+      "ventilator_used",
+      "oxygen_saturation"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "symptoms",
+      "onset_date",
+      "severity_scale"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "radiology_report",
+      "mri_scan_result",
+      "xray_image_id"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "allergy_substance",
+      "reaction_type",
+      "anaphylaxis_risk"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "immunization_type",
+      "vaccine_date",
+      "lot_number"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "discharge_summary",
+      "follow_up_appointment",
+      "referral_doctor"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "icd10_code",
+      "cpt_code",
+      "drg_weight"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "snf_admission",
+      "hospice_indicator",
+      "palliative_care"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "apgar_score",
+      "gestational_age",
+      "birth_weight_grams"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "gleason_score",
+      "tnm_staging",
+      "biopsy_result"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "gcs_motor",
+      "gcs_verbal",
+      "gcs_eyes",
+      "pupil_reactivity"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "well_id",
+      "production_volume",
+      "oil_rate",
+      "gas_rate"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "pressure",
+      "temperature",
+      "location",
+      "refinery_name"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "oil_price",
+      "net_weight",
+      "work_shift"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "oil_import_dependency",
+      "strait_hormuz",
+      "energy_consumption_mw"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "price_change",
+      "price_change_pct",
+      "inflation_risk",
+      "vulnerability"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "crude",
+      "gas",
+      "pipeline",
+      "reservoir",
+      "barrel"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "fuel",
+      "oil",
+      "brent_usd",
+      "wti_usd"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "destination_arrival_date",
+      "origin_departure_date",
+      "net_weight"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "pjm_load_mw",
+      "avgtemperature",
+      "aep_mw"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "refinery",
+      "crude_output",
+      "gas_output",
+      "barrel_yield"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "drill_site_id",
+      "rig_name",
+      "operator_company"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "pump_jack_id",
+      "strokes_per_minute",
+      "rod_string_weight"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "flowline_pressure",
+      "choke_size",
+      "water_cut_pct"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "tank_battery_id",
+      "oil_level",
+      "water_level",
+      "tank_capacity"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "compressor_station",
+      "suction_pressure",
+      "discharge_pressure"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "fractionation_tower",
+      "distillate_yield",
+      "naphtha_yield"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "offshore_platform",
+      "subsea_manifold",
+      "riser_tension"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "seismic_survey_id",
+      "acoustic_impedance",
+      "porosity_pct"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "shale_play",
+      "lateral_length",
+      "frac_stages"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "shipment_bol",
+      "tanker_name",
+      "api_gravity",
+      "sulfur_content"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "gor_ratio",
+      "bhp_pressure",
+      "pvt_analysis"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "kerogen_type",
+      "vitrinite_reflectance",
+      "toc_pct"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "mud_weight",
+      "ecd_density",
+      "annular_velocity"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "sucker_rod_fatigue",
+      "dynagraph_card",
+      "fluid_pound"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "btu_content",
+      "mmbtu_price",
+      "henry_hub_basis"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "cst_bal_dly",
+      "txn_val_inr",
+      "cr_lmt_val"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "rtn_no",
+      "acct_numb",
+      "srt_cd_val"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "ch_bk_flg",
+      "pymt_inst_id",
+      "auth_stat"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "esc_bal_amt",
+      "trst_acct_id",
+      "fiduciary_ind"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "mkr_chk_usr",
+      "auth_lvl_cd",
+      "audit_seq_no"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "dbt_cr_ind",
+      "txn_narrative",
+      "val_dt_sec"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "overdraft_drawn",
+      "od_int_rate",
+      "od_limit"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "lending_pool",
+      "collateral_haircut",
+      "margin_call_flg"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "sepa_iban",
+      "bic_swift_id",
+      "cross_border_tx"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "kyc_expiry",
+      "pep_check_dt",
+      "ofac_match_score"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "amortization_period",
+      "balloon_payment_amt",
+      "origination_fee"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "yield_to_maturity",
+      "coupon_freq",
+      "isin_code"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "merch_category_code",
+      "pos_entry_mode",
+      "terminal_owner"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "reconciliation_discrepancy",
+      "suspense_account_bal",
+      "adj_entry_id"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "chg_off_amt",
+      "recovery_rate",
+      "non_performing_asset"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "drawdown_amt",
+      "undrawn_commitment",
+      "credit_facility_id"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "ach_routing",
+      "direct_deposit_ind",
+      "pre_auth_debit"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "card_bin_no",
+      "pin_retry_count",
+      "emv_chip_data"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "cust_risk_rating",
+      "sars_filing_ind",
+      "suspicious_activity_score"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "cash_reserve_ratio",
+      "liquidity_coverage_idx",
+      "net_stable_funding"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "chargeback_reason_code",
+      "disputed_txn_amt",
+      "arbitration_status"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "ledger_balance_amt",
+      "cleared_funds_amt",
+      "unposted_debits"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "escrow_tax_payment",
+      "piti_payment_amt",
+      "servicing_fee_pct"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "interest_bearing_ind",
+      "apy_rate_pct",
+      "tier_minimum_bal"
+    ]
+  },
+  {
+    "truth": "Banking",
+    "cols": [
+      "treasury_bill_yield",
+      "fed_funds_rate",
+      "prime_lending_rate"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "plcy_prem_due",
+      "cov_lmt_usd",
+      "ded_amt_val"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "clm_status_cd",
+      "adj_notes_txt",
+      "loss_evt_dt"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "uw_risk_tier",
+      "bind_date_val",
+      "lapse_days_cnt"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "coinsurance_pct",
+      "oop_max_limit",
+      "copay_tier_cd"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "subrog_recov_amt",
+      "salvage_dist_dt",
+      "total_loss_pct"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "ibnr_reserve_val",
+      "loss_dev_factor",
+      "actuarial_mismatch"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "reins_ceded_prem",
+      "retrocession_ind",
+      "facultative_share"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "mvr_violation_count",
+      "sr22_required_flg",
+      "points_on_license"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "flood_hazard_zone",
+      "elevation_cert_ind",
+      "seismic_risk_score"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "workers_comp_class_cd",
+      "payroll_audited_amt",
+      "mod_factor_val"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "life_insured_dob",
+      "beneficiary_pct_share",
+      "contingent_beneficiary"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "unearned_prem_reserve",
+      "earned_prem_ytd",
+      "loss_adjustment_exp"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "no_claims_bonus_pct",
+      "renewal_invite_sent",
+      "lapsed_policy_reactivation"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "claim_examiner_id",
+      "field_adjuster_assigned",
+      "independent_appraiser"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "bodily_injury_limit",
+      "property_damage_limit",
+      "umbrella_excess_cov"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "prior_carrier_name",
+      "continuous_coverage_months",
+      "gap_insurance_flg"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "telematics_device_status",
+      "acceleration_spikes",
+      "braking_deceleration"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "marine_cargo_manifest",
+      "hull_machinery_cov",
+      "general_average_ind"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "direct_writer_agent",
+      "broker_of_record_letter",
+      "commission_override"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "keyman_insurance_flg",
+      "buy_sell_agreement_value",
+      "corporate_owned_life"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "warranty_duration_months",
+      "extended_warranty_cost",
+      "repair_limit_cap"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "aggregate_deductible_limit",
+      "stop_loss_attachment",
+      "reinsurance_layer"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "property_replacement_basis",
+      "actual_cash_val",
+      "inflation_guard_pct"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "claimant_rep_attorney",
+      "litigation_status_cd",
+      "settlement_offer_amt"
+    ]
+  },
+  {
+    "truth": "Insurance",
+    "cols": [
+      "experience_rating_period",
+      "prospective_rating_flg",
+      "retrospective_premium"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "pt_mrn_id",
+      "diag_icd10_cd",
+      "rx_ndc_code"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "hosp_adm_dt",
+      "dc_summary_txt",
+      "att_phys_npi"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "sys_bp_idx",
+      "dia_bp_idx",
+      "pulse_rate_bpm"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "lab_panel_result",
+      "ref_range_high",
+      "abnormal_flag_cd"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "cpt_billing_code",
+      "modifier_code_1",
+      "hcpcs_service_cd"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "gleason_score_val",
+      "tnm_t_stage",
+      "tnm_n_stage",
+      "metastasis_ind"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "apgar_5min_score",
+      "gestational_weeks",
+      "neonatal_nicu_days"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "gcs_motor_response",
+      "gcs_eye_opening",
+      "pupil_constriction_flg"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "palliative_care_consult",
+      "hospice_elect_dt",
+      "dnr_status_ind"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "vent_start_datetime",
+      "fi02_oxygen_pct",
+      "peep_pressure_cm"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "surgical_incision_site",
+      "anesthesia_induction_time",
+      "sponge_count_verified"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "allergen_trigger_name",
+      "epinephrine_administered",
+      "desensitization_dose"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "vaccine_lot_number",
+      "immunization_registry_id",
+      "booster_dose_seq"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "referring_provider_npi",
+      "prior_auth_number",
+      "medical_necessity_ind"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "physiotherapy_sessions",
+      "rom_flexion_degrees",
+      "assistive_device_type"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "triage_acuity_level",
+      "door_to_provider_mins",
+      "left_without_being_seen"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "eeg_electrode_count",
+      "seizure_duration_seconds",
+      "ictal_onset_zone"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "dialysis_treatment_hours",
+      "ultrafiltration_volume",
+      "fistula_flow_rate"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "chemotherapy_cycle_no",
+      "infusion_duration_mins",
+      "nadir_anc_count"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "organ_transplant_donor_id",
+      "mela_score_val",
+      "cold_ischemia_time"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "psychiatric_dsm5_diagnosis",
+      "suicide_risk_assessment",
+      "involuntary_hold_hours"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "pacemaker_battery_status",
+      "lead_impedance_ohms",
+      "pacing_threshold_volts"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "intraocular_pressure_od",
+      "visual_acuity_os",
+      "cup_to_disc_ratio"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "audiogram_db_loss",
+      "tympanometry_curve",
+      "hearing_aid_profile"
+    ]
+  },
+  {
+    "truth": "Healthcare",
+    "cols": [
+      "skin_lesion_diameter",
+      "biopsy_margins_clear",
+      "dermatopathology_notes"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "wl_pres_psi",
+      "oil_prod_bbl",
+      "gas_prod_mcf"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "ref_distill_twr",
+      "naphtha_yield_pct",
+      "brent_crude_usd"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "pipe_flow_m3h",
+      "suction_press_bar",
+      "leak_detection_ind"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "seismic_impedance",
+      "formation_porosity",
+      "permeability_md"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "shale_play_name",
+      "lateral_len_ft",
+      "frac_fluid_bbl"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "gor_ratio_scfstb",
+      "reservoir_drive_type",
+      "bubble_point_pressure"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "mud_density_ppg",
+      "ecd_equivalent_density",
+      "annular_velocity_fpm"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "sucker_rod_dyno_card",
+      "fluid_pound_detection",
+      "pump_depth_ft"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "gas_heating_value_btu",
+      "henry_hub_price_usd",
+      "ngl_composition_pct"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "oil_spill_coords",
+      "dispersant_volume_gal",
+      "environmental_remediation"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "wellhead_choke_size",
+      "tubing_pressure_psi",
+      "casing_pressure_psi"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "api_gravity_degrees",
+      "sulfur_content_pct",
+      "salt_content_ptb"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "offshore_water_depth",
+      "riser_tension_kips",
+      "subsea_bop_status"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "vitrinite_reflectance_ro",
+      "total_organic_carbon",
+      "kerogen_maturation"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "steam_injection_rate",
+      "sagd_well_pair_id",
+      "bitumen_viscosity_cp"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "liquefaction_train_no",
+      "lng_tanker_capacity",
+      "boil_off_gas_rate"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "catalytic_cracker_feed",
+      "coke_yield_wt_pct",
+      "gasoline_octane_rating"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "well_borehole_azimuth",
+      "true_vertical_depth",
+      "measured_depth_ft"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "decline_exponent_b",
+      "initial_decline_rate_di",
+      "estimated_ultimate_recovery"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "underground_gas_storage",
+      "cushion_gas_volume",
+      "working_gas_capacity"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "water_injection_rate",
+      "voidage_replacement_ratio",
+      "sweep_efficiency"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "petroleum_exploration_licence",
+      "block_number_grid",
+      "bid_round_year"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "well_cement_slurry",
+      "cement_bond_log_amplitude",
+      "top_of_cement_depth"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "pipeline_piggery_run",
+      "magnetic_flux_leakage",
+      "pipe_wall_thinning_pct"
+    ]
+  },
+  {
+    "truth": "Petroleum",
+    "cols": [
+      "coalbed_methane_desorption",
+      "cleat_permeability",
+      "produced_water_salinity"
+    ]
+  }
+]

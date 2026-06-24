@@ -1,0 +1,854 @@
+[
+    {
+        "dataset": "mlg-ulb/creditcardfraud",
+        "industry": "Banking",
+        "columns": [
+            "Time",
+            "Amount",
+            "Class"
+        ]
+    },
+    {
+        "dataset": "barelydedicated/bank-customer-churn-modeling",
+        "industry": "Banking",
+        "columns": [
+            "RowNumber",
+            "CustomerId",
+            "Surname",
+            "CreditScore",
+            "Geography",
+            "Gender",
+            "Age",
+            "Tenure",
+            "Balance",
+            "NumOfProducts",
+            "HasCrCard",
+            "IsActiveMember",
+            "EstimatedSalary",
+            "Exited"
+        ]
+    },
+    {
+        "dataset": "nitsbat/data-of-atm-transaction-of-xyz-bank",
+        "industry": "Banking",
+        "columns": [
+            "ATM Name",
+            "Transaction Date",
+            "No Of Withdrawals",
+            "No Of XYZ Card Withdrawals",
+            "No Of Other Card Withdrawals",
+            "Total amount Withdrawn",
+            "Amount withdrawn XYZ Card",
+            "Amount withdrawn Other Card",
+            "Weekday",
+            "Festival Religion",
+            "Working Day",
+            "Holiday Sequence"
+        ]
+    },
+    {
+        "dataset": "gauravtopre/bank-customer-churn-dataset",
+        "industry": "Banking",
+        "columns": [
+            "customer_id",
+            "credit_score",
+            "country",
+            "gender",
+            "age",
+            "tenure",
+            "balance",
+            "products_number",
+            "credit_card",
+            "active_member",
+            "estimated_salary",
+            "churn"
+        ]
+    },
+    {
+        "dataset": "bhuviranga/customer-churn-data",
+        "industry": "Banking",
+        "columns": [
+            "customer_id",
+            "credit_score",
+            "country",
+            "gender",
+            "age",
+            "tenure",
+            "balance",
+            "products_number",
+            "credit_card",
+            "active_member",
+            "estimated_salary",
+            "churn"
+        ]
+    },
+    {
+        "dataset": "parthpatel2130/realistic-loan-approval-dataset-us-and-canada",
+        "industry": "Banking",
+        "columns": [
+            "customer_id",
+            "age",
+            "occupation_status",
+            "years_employed",
+            "annual_income",
+            "credit_score",
+            "credit_history_years",
+            "savings_assets",
+            "current_debt",
+            "defaults_on_file",
+            "delinquencies_last_2yrs",
+            "derogatory_marks",
+            "product_type",
+            "loan_intent",
+            "loan_amount",
+            "interest_rate",
+            "debt_to_income_ratio",
+            "loan_to_income_ratio",
+            "payment_to_income_ratio",
+            "loan_status"
+        ]
+    },
+    {
+        "dataset": "kunchamanjula/bank-personal-loans-accepetance",
+        "industry": "Banking",
+        "columns": [
+            "ID",
+            "Age",
+            "Experience",
+            "Income",
+            "ZIP Code",
+            "Family",
+            "CCAvg",
+            "Education",
+            "Mortgage",
+            "Personal Loan",
+            "Securities Account",
+            "CD Account",
+            "Online",
+            "CreditCard"
+        ]
+    },
+    {
+        "dataset": "laotse/credit-risk-dataset",
+        "industry": "Banking",
+        "columns": [
+            "person_age",
+            "person_income",
+            "person_home_ownership",
+            "person_emp_length",
+            "loan_intent",
+            "loan_grade",
+            "loan_amnt",
+            "loan_int_rate",
+            "loan_status",
+            "loan_percent_income",
+            "cb_person_default_on_file",
+            "cb_person_cred_hist_length"
+        ]
+    },
+    {
+        "dataset": "shivamb/bank-customer-segmentation",
+        "industry": "Banking",
+        "columns": [
+            "TransactionID",
+            "CustomerID",
+            "CustomerDOB",
+            "CustGender",
+            "CustLocation",
+            "CustAccountBalance",
+            "TransactionDate",
+            "TransactionTime",
+            "TransactionAmount (INR)"
+        ]
+    },
+    {
+        "dataset": "ealaxi/paysim1",
+        "industry": "Banking",
+        "columns": [
+            "step",
+            "type",
+            "amount",
+            "nameOrig",
+            "oldbalanceOrg",
+            "newbalanceOrig",
+            "nameDest",
+            "oldbalanceDest",
+            "newbalanceDest",
+            "isFraud",
+            "isFlaggedFraud"
+        ]
+    },
+    {
+        "dataset": "willianoliveiragibin/healthcare-insurance",
+        "industry": "Insurance",
+        "columns": [
+            "age",
+            "sex",
+            "bmi",
+            "children",
+            "smoker",
+            "region",
+            "charges"
+        ]
+    },
+    {
+        "dataset": "simranjain17/insurance",
+        "industry": "Insurance",
+        "columns": [
+            "age",
+            "sex",
+            "bmi",
+            "children",
+            "smoker",
+            "region",
+            "charges"
+        ]
+    },
+    {
+        "dataset": "prasad22/healthcare-dataset",
+        "industry": "Healthcare",
+        "columns": [
+            "Name",
+            "Age",
+            "Gender",
+            "Blood Type",
+            "Medical Condition",
+            "Date of Admission",
+            "Doctor",
+            "Hospital",
+            "Insurance Provider",
+            "Billing Amount",
+            "Room Number",
+            "Admission Type",
+            "Discharge Date",
+            "Medication",
+            "Test Results"
+        ]
+    },
+    {
+        "dataset": "wajahat1064/healthcare-appointment-dataset",
+        "industry": "Healthcare",
+        "columns": [
+            "PatientId",
+            "AppointmentID",
+            "Gender",
+            "ScheduledDay",
+            "AppointmentDay",
+            "Age",
+            "Neighbourhood",
+            "Scholarship",
+            "Hipertension",
+            "Diabetes",
+            "Alcoholism",
+            "Handcap",
+            "SMS_received",
+            "Showed_up",
+            "Date.diff"
+        ]
+    },
+    {
+        "dataset": "mahdieh002/petroleum-transportation",
+        "industry": "Petroleum",
+        "columns": [
+            "Work shift",
+            "Type",
+            "Refinery",
+            "Origin Departure Date",
+            "Origin Net Weight",
+            "Destination Arrival Date",
+            "Destination Net Weight"
+        ]
+    },
+    {
+        "dataset": "zkskhurram/global-petrol-prices-impact-of-2026-us-iran-war",
+        "industry": "Petroleum",
+        "columns": [
+            "Country",
+            "Region",
+            "Oil_Import_Pct",
+            "GDP_Impact_Pct",
+            "Inflation_Risk",
+            "Stock_Market_Change",
+            "Currency_Pressure",
+            "Policy_Response",
+            "Vulnerability",
+            "Population_M"
+        ]
+    },
+    {
+        "dataset": "zkskhurram/global-petrol-prices-impact-of-2026-us-iran-war",
+        "industry": "Petroleum",
+        "columns": [
+            "Date",
+            "Brent_USD",
+            "WTI_USD",
+            "Brent_Change_Pct",
+            "WTI_Change_Pct",
+            "Phase",
+            "Strait_Hormuz"
+        ]
+    },
+    {
+        "dataset": "zkskhurram/global-petrol-prices-impact-of-2026-us-iran-war",
+        "industry": "Petroleum",
+        "columns": [
+            "Country",
+            "ISO",
+            "Region",
+            "Currency",
+            "Before_War_Price",
+            "Mar7_Price",
+            "Unit",
+            "Amount_Change",
+            "Pct_Increase",
+            "Trend",
+            "Before_War_USD",
+            "Mar7_USD",
+            "Oil_Import_Dep"
+        ]
+    },
+    {
+        "dataset": "zkskhurram/global-petrol-prices-impact-of-2026-us-iran-war",
+        "industry": "Petroleum",
+        "columns": [
+            "Category",
+            "Type",
+            "Title",
+            "Description",
+            "Impact_Level",
+            "Affected",
+            "Source"
+        ]
+    },
+    {
+        "dataset": "zkskhurram/global-petrol-prices-impact-of-2026-us-iran-war",
+        "industry": "Petroleum",
+        "columns": [
+            "Date",
+            "Event",
+            "Description",
+            "Location",
+            "Category"
+        ]
+    },
+    {
+        "dataset": "litvinenko630/insurance-claims",
+        "industry": "Insurance",
+        "columns": [
+            "policy_id",
+            "subscription_length",
+            "vehicle_age",
+            "customer_age",
+            "region_code",
+            "region_density",
+            "segment",
+            "model",
+            "fuel_type",
+            "max_torque",
+            "max_power",
+            "engine_type",
+            "airbags",
+            "is_esc",
+            "is_adjustable_steering",
+            "is_tpms",
+            "is_parking_sensors",
+            "is_parking_camera",
+            "rear_brakes_type",
+            "displacement",
+            "cylinder",
+            "transmission_type",
+            "steering_type",
+            "turning_radius",
+            "length",
+            "width",
+            "gross_weight",
+            "is_front_fog_lights",
+            "is_rear_window_wiper",
+            "is_rear_window_washer",
+            "is_rear_window_defogger",
+            "is_brake_assist",
+            "is_power_door_locks",
+            "is_central_locking",
+            "is_power_steering",
+            "is_driver_seat_height_adjustable",
+            "is_day_night_rear_view_mirror",
+            "is_ecw",
+            "is_speed_alert",
+            "ncap_rating",
+            "claim_status"
+        ]
+    },
+    {
+        "dataset": "shivamb/vehicle-claim-fraud-detection",
+        "industry": "Insurance",
+        "columns": [
+            "\ufeffMonth",
+            "WeekOfMonth",
+            "DayOfWeek",
+            "Make",
+            "AccidentArea",
+            "DayOfWeekClaimed",
+            "MonthClaimed",
+            "WeekOfMonthClaimed",
+            "Sex",
+            "MaritalStatus",
+            "Age",
+            "Fault",
+            "PolicyType",
+            "VehicleCategory",
+            "VehiclePrice",
+            "FraudFound_P",
+            "PolicyNumber",
+            "RepNumber",
+            "Deductible",
+            "DriverRating",
+            "Days_Policy_Accident",
+            "Days_Policy_Claim",
+            "PastNumberOfClaims",
+            "AgeOfVehicle",
+            "AgeOfPolicyHolder",
+            "PoliceReportFiled",
+            "WitnessPresent",
+            "AgentType",
+            "NumberOfSuppliments",
+            "AddressChange_Claim",
+            "NumberOfCars",
+            "Year",
+            "BasePolicy"
+        ]
+    },
+    {
+        "dataset": "thedevastator/insurance-claim-analysis-demographic-and-health",
+        "industry": "Insurance",
+        "columns": [
+            "index",
+            "PatientID",
+            "age",
+            "gender",
+            "bmi",
+            "bloodpressure",
+            "diabetic",
+            "children",
+            "smoker",
+            "region",
+            "claim"
+        ]
+    },
+    {
+        "dataset": "samialyasin/insurance-data-personal-auto-line-of-business",
+        "industry": "Insurance",
+        "columns": [
+            "Age",
+            "Is_Senior",
+            "Marital_Status",
+            "Married_Premium_Discount",
+            "Prior_Insurance",
+            "Prior_Insurance_Premium_Adjustment",
+            "Claims_Frequency",
+            "Claims_Severity",
+            "Claims_Adjustment",
+            "Policy_Type",
+            "Policy_Adjustment",
+            "Premium_Amount",
+            "Safe_Driver_Discount",
+            "Multi_Policy_Discount",
+            "Bundling_Discount",
+            "Total_Discounts",
+            "Source_of_Lead",
+            "Time_Since_First_Contact",
+            "Conversion_Status",
+            "Website_Visits",
+            "Inquiries",
+            "Quotes_Requested",
+            "Time_to_Conversion",
+            "Credit_Score",
+            "Premium_Adjustment_Credit",
+            "Region",
+            "Premium_Adjustment_Region"
+        ]
+    },
+    {
+        "dataset": "muqaddasejaz/healthcare-insurance-datasets",
+        "industry": "Insurance",
+        "columns": [
+            "age",
+            "sex",
+            "bmi",
+            "children",
+            "smoker",
+            "region",
+            "charges"
+        ]
+    },
+    {
+        "dataset": "anmolkumar/health-insurance-cross-sell-prediction",
+        "industry": "Insurance",
+        "columns": [
+            "id",
+            "Response"
+        ]
+    },
+    {
+        "dataset": "anmolkumar/health-insurance-cross-sell-prediction",
+        "industry": "Insurance",
+        "columns": [
+            "id",
+            "Gender",
+            "Age",
+            "Driving_License",
+            "Region_Code",
+            "Previously_Insured",
+            "Vehicle_Age",
+            "Vehicle_Damage",
+            "Annual_Premium",
+            "Policy_Sales_Channel",
+            "Vintage"
+        ]
+    },
+    {
+        "dataset": "anmolkumar/health-insurance-cross-sell-prediction",
+        "industry": "Insurance",
+        "columns": [
+            "id",
+            "Gender",
+            "Age",
+            "Driving_License",
+            "Region_Code",
+            "Previously_Insured",
+            "Vehicle_Age",
+            "Vehicle_Damage",
+            "Annual_Premium",
+            "Policy_Sales_Channel",
+            "Vintage",
+            "Response"
+        ]
+    },
+    {
+        "dataset": "teertha/ushealthinsurancedataset",
+        "industry": "Insurance",
+        "columns": [
+            "age",
+            "sex",
+            "bmi",
+            "children",
+            "smoker",
+            "region",
+            "charges"
+        ]
+    },
+    {
+        "dataset": "ifteshanajnin/carinsuranceclaimprediction-classification",
+        "industry": "Insurance",
+        "columns": [
+            "policy_id",
+            "is_claim"
+        ]
+    },
+    {
+        "dataset": "ifteshanajnin/carinsuranceclaimprediction-classification",
+        "industry": "Insurance",
+        "columns": [
+            "policy_id",
+            "policy_tenure",
+            "age_of_car",
+            "age_of_policyholder",
+            "area_cluster",
+            "population_density",
+            "make",
+            "segment",
+            "model",
+            "fuel_type",
+            "max_torque",
+            "max_power",
+            "engine_type",
+            "airbags",
+            "is_esc",
+            "is_adjustable_steering",
+            "is_tpms",
+            "is_parking_sensors",
+            "is_parking_camera",
+            "rear_brakes_type",
+            "displacement",
+            "cylinder",
+            "transmission_type",
+            "gear_box",
+            "steering_type",
+            "turning_radius",
+            "length",
+            "width",
+            "height",
+            "gross_weight",
+            "is_front_fog_lights",
+            "is_rear_window_wiper",
+            "is_rear_window_washer",
+            "is_rear_window_defogger",
+            "is_brake_assist",
+            "is_power_door_locks",
+            "is_central_locking",
+            "is_power_steering",
+            "is_driver_seat_height_adjustable",
+            "is_day_night_rear_view_mirror",
+            "is_ecw",
+            "is_speed_alert",
+            "ncap_rating"
+        ]
+    },
+    {
+        "dataset": "ifteshanajnin/carinsuranceclaimprediction-classification",
+        "industry": "Insurance",
+        "columns": [
+            "policy_id",
+            "policy_tenure",
+            "age_of_car",
+            "age_of_policyholder",
+            "area_cluster",
+            "population_density",
+            "make",
+            "segment",
+            "model",
+            "fuel_type",
+            "max_torque",
+            "max_power",
+            "engine_type",
+            "airbags",
+            "is_esc",
+            "is_adjustable_steering",
+            "is_tpms",
+            "is_parking_sensors",
+            "is_parking_camera",
+            "rear_brakes_type",
+            "displacement",
+            "cylinder",
+            "transmission_type",
+            "gear_box",
+            "steering_type",
+            "turning_radius",
+            "length",
+            "width",
+            "height",
+            "gross_weight",
+            "is_front_fog_lights",
+            "is_rear_window_wiper",
+            "is_rear_window_washer",
+            "is_rear_window_defogger",
+            "is_brake_assist",
+            "is_power_door_locks",
+            "is_central_locking",
+            "is_power_steering",
+            "is_driver_seat_height_adjustable",
+            "is_day_night_rear_view_mirror",
+            "is_ecw",
+            "is_speed_alert",
+            "ncap_rating",
+            "is_claim"
+        ]
+    },
+    {
+        "dataset": "mirichoi0218/insurance",
+        "industry": "Insurance",
+        "columns": [
+            "age",
+            "sex",
+            "bmi",
+            "children",
+            "smoker",
+            "region",
+            "charges"
+        ]
+    },
+    {
+        "dataset": "rahulvyasm/medical-insurance-cost-prediction",
+        "industry": "Insurance",
+        "columns": [
+            "age",
+            "sex",
+            "bmi",
+            "children",
+            "smoker",
+            "region",
+            "charges"
+        ]
+    },
+    {
+        "dataset": "mathchi/diabetes-data-set",
+        "industry": "Healthcare",
+        "columns": [
+            "Pregnancies",
+            "Glucose",
+            "BloodPressure",
+            "SkinThickness",
+            "Insulin",
+            "BMI",
+            "DiabetesPedigreeFunction",
+            "Age",
+            "Outcome"
+        ]
+    },
+    {
+        "dataset": "fedesoriano/stroke-prediction-dataset",
+        "industry": "Healthcare",
+        "columns": [
+            "id",
+            "gender",
+            "age",
+            "hypertension",
+            "heart_disease",
+            "ever_married",
+            "work_type",
+            "Residence_type",
+            "avg_glucose_level",
+            "bmi",
+            "smoking_status",
+            "stroke"
+        ]
+    },
+    {
+        "dataset": "nareshbhat/health-care-data-set-on-heart-attack-possibility",
+        "industry": "Healthcare",
+        "columns": [
+            "\ufeffage",
+            "sex",
+            "cp",
+            "trestbps",
+            "chol",
+            "fbs",
+            "restecg",
+            "thalach",
+            "exang",
+            "oldpeak",
+            "slope",
+            "ca",
+            "thal",
+            "target"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "AEP_MW"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "COMED_MW"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "DAYTON_MW"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "DEOK_MW"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "DOM_MW"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "DUQ_MW"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "EKPC_MW"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "FE_MW"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "NI_MW"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "PJME_MW"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "PJMW_MW"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "AEP",
+            "COMED",
+            "DAYTON",
+            "DEOK",
+            "DOM",
+            "DUQ",
+            "EKPC",
+            "FE",
+            "NI",
+            "PJME",
+            "PJMW",
+            "PJM_Load"
+        ]
+    },
+    {
+        "dataset": "robikscube/hourly-energy-consumption",
+        "industry": "Petroleum",
+        "columns": [
+            "Datetime",
+            "PJM_Load_MW"
+        ]
+    },
+    {
+        "dataset": "sudalairajkumar/daily-temperature-of-major-cities",
+        "industry": "Petroleum",
+        "columns": [
+            "Region",
+            "Country",
+            "State",
+            "City",
+            "Month",
+            "Day",
+            "Year",
+            "AvgTemperature"
+        ]
+    }
+]
